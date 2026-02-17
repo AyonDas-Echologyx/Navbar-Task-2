@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Menu Dropdown</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <div class="wrap">
+        <nav class="topnav" aria-label="Main navigation">
+            <ul class="navRoot" role="menubar">
+
+                <li class="navItem" role="none">
+                    <a class="navLink" role="menuitem" href="#">My dashboard</a>
+                </li>
+
+                <li class="navItem" role="none">
+                    <a class="navLink" role="menuitem" href="#">Likes</a>
+                </li>
+
+                <li class="navItem navItem--dropdown" role="none">
+                    <button class="navLink navBtn navLink--active" type="button" aria-haspopup="true"
+                        aria-expanded="false" id="viewsBtn">
+                        Views
+                    </button>
+
+                    <ul class="dropdown" role="menu" aria-label="Views submenu">
+                        <li role="none">
+                            <a class="dropLink" role="menuitem" href="#">
+                                <span class="ico ico-doc" aria-hidden="true"></span>
+                                <span class="text">Documents</span>
+                            </a>
+                        </li>
+
+                        <li role="none">
+                            <a class="dropLink" role="menuitem" href="#">
+                                <span class="ico ico-msg" aria-hidden="true"></span>
+                                <span class="text">Messages</span>
+                            </a>
+                        </li>
+
+                        <li role="none">
+                            <a class="dropLink" role="menuitem" href="#">
+                                <span class="ico ico-out" aria-hidden="true"></span>
+                                <span class="text">Sign Out</span>
+
+                            </a>
+                        </li>
+                    </ul>
+                </li>
+
+                <li class="navItem" role="none">
+                    <a class="navLink" role="menuitem" href="#">Uploads</a>
+                </li>
+
+                <li class="navItem" role="none">
+                    <a class="navLink" role="menuitem" href="#">Videos</a>
+                </li>
+
+                <li class="navItem" role="none">
+                    <a class="navLink" role="menuitem" href="#">Documents</a>
+                </li>
+
+            </ul>
+        </nav>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
